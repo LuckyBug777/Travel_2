@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VQuint Expeditions — Luxury Travel Redefined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION — Floating Pill-Shaped Bar
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">VQUINT</a>
+      <ul class="nav-links">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#inquire">Contact</a></li>
+      </ul>
+      <a href="#inquire" class="nav-cta">Plan Your Escape</a>
+      <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO — Breathtaking Full-Screen
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=80" alt="Stunning tropical beach with crystal-clear water" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag">Luxury Travel, Reimagined</p>
+      <h1 class="hero-title">Discover the World's<br />Most <em>Extraordinary</em> Escapes</h1>
+    </div>
+
+    <!-- Glassmorphism Search Card -->
+    <div class="hero-search-card">
+      <div class="search-group">
+        <label for="search-dest">Destination</label>
+        <select id="search-dest">
+          <option value="">Where to?</option>
+          <option>Santorini, Greece</option>
+          <option>Amalfi Coast, Italy</option>
+          <option>Bali, Indonesia</option>
+          <option>Maldives</option>
+          <option>Provence, France</option>
+        </select>
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-group">
+        <label for="search-date">Check In</label>
+        <input type="date" id="search-date" />
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-group">
+        <label for="search-date-out">Check Out</label>
+        <input type="date" id="search-date-out" />
+      </div>
+      <button class="search-btn">Explore</button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       DESTINATIONS — Curated Palettes Grid
+  ═══════════════════════════════════════════ -->
+  <section class="section destinations" id="destinations">
+    <div class="section-header">
+      <p class="section-tag">Curated Palettes</p>
+      <h2 class="section-title">Handpicked Destinations</h2>
+      <p class="section-sub">Every journey is a masterpiece, carefully composed from the world's most vibrant corners.</p>
+    </div>
+
+    <div class="dest-grid">
+      <!-- Card 1 — Large -->
+      <article class="dest-card dest-card--large">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80" alt="Santorini blue domes overlooking the Aegean Sea" loading="lazy" />
+          <span class="dest-tag dest-tag--coastal">Coastal</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Santorini, Greece</h3>
+          <p>White-washed villages perched above endless blue</p>
+          <span class="dest-price">From $4,200 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="dest-card">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Lush Bali rice terraces" loading="lazy" />
+          <span class="dest-tag dest-tag--wellness">Wellness</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Bali, Indonesia</h3>
+          <p>Emerald jungles, sacred temples & total serenity</p>
+          <span class="dest-price">From $3,800 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="dest-card">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1534008757030-27299c4371b6?auto=format&fit=crop&w=800&q=80" alt="Amalfi Coast colorful village" loading="lazy" />
+          <span class="dest-tag dest-tag--adventure">Adventure</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Amalfi Coast, Italy</h3>
+          <p>Sun-drenched cliffs & limoncello-dipped sunsets</p>
+          <span class="dest-price">From $5,100 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="dest-card">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Overwater bungalow in the Maldives" loading="lazy" />
+          <span class="dest-tag dest-tag--coastal">Coastal</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Maldives</h3>
+          <p>Private overwater villas on turquoise atolls</p>
+          <span class="dest-price">From $6,500 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="dest-card">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=800&q=80" alt="Turquoise waters of Capri, Italy" loading="lazy" />
+          <span class="dest-tag dest-tag--adventure">Adventure</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Capri, Italy</h3>
+          <p>Azure grottoes & dramatic cliffs over the Tyrrhenian Sea</p>
+          <span class="dest-price">From $4,600 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 6 — Large -->
+      <article class="dest-card dest-card--large">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80" alt="Lavender fields of Provence" loading="lazy" />
+          <span class="dest-tag dest-tag--wellness">Wellness</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Provence, France</h3>
+          <p>Endless lavender fields & golden countryside light</p>
+          <span class="dest-price">From $4,900 / person</span>
+        </div>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="dest-card">
+        <div class="dest-card__img">
+          <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80" alt="Dubrovnik old town and Adriatic coast" loading="lazy" />
+          <span class="dest-tag dest-tag--coastal">Coastal</span>
+        </div>
+        <div class="dest-card__info">
+          <h3>Dubrovnik, Croatia</h3>
+          <p>Ancient walls & sapphire waters of the Adriatic</p>
+          <span class="dest-price">From $3,900 / person</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EXPERIENCES — Horizontal Scroll
+  ═══════════════════════════════════════════ -->
+  <section class="section experiences" id="experiences">
+    <div class="section-header">
+      <p class="section-tag">Sensory Experiences</p>
+      <h2 class="section-title">Moments That Stay Forever</h2>
+      <p class="section-sub">Drag to explore the extraordinary experiences we curate for our guests.</p>
+    </div>
+
+    <div class="exp-track-wrapper">
+      <div class="exp-track" id="expTrack">
+        <!-- Experience Cards -->
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1540946485063-a40da27545f8?auto=format&fit=crop&w=600&q=80" alt="Luxury yacht on open water" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">⛵</span>
+            <h4>Private Yacht Charters</h4>
+            <p>Sail hidden coastlines aboard your own crewed vessel</p>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=80" alt="Mountain sunrise hike" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">🏔️</span>
+            <h4>Sunrise Summit Treks</h4>
+            <p>Chase golden hour from the world's highest peaks</p>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Fine dining table" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">🍷</span>
+            <h4>Vineyard Tastings</h4>
+            <p>Private tastings at legendary estates in Tuscany</p>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80" alt="Scuba diving coral reef" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">🤿</span>
+            <h4>Coral Reef Diving</h4>
+            <p>Explore vibrant underwater worlds with expert guides</p>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=600&q=80" alt="Luxury spa treatment" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">🧖</span>
+            <h4>Wellness Retreats</h4>
+            <p>Holistic rejuvenation at world-class spa sanctuaries</p>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__img">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=80" alt="Luxury glamping under the stars" loading="lazy" />
+          </div>
+          <div class="exp-card__body">
+            <span class="exp-card__icon">✨</span>
+            <h4>Starlight Glamping</h4>
+            <p>Sleep under the cosmos in ultra-luxury desert tents</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       INQUIRE — Start the Journey
+  ═══════════════════════════════════════════ -->
+  <section class="section inquire" id="inquire">
+    <div class="section-header">
+      <p class="section-tag">Start the Journey</p>
+      <h2 class="section-title">Let's Craft Your Escape</h2>
+      <p class="section-sub">Tell us about your dream journey. Our travel architects will design every detail.</p>
+    </div>
+
+    <div class="inquire-grid">
+      <div class="inquire-image">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=900&q=80" alt="Couple enjoying sunset at luxury resort" loading="lazy" />
+      </div>
+      <form class="inquire-form" id="inquireForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Your first name" required />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Your last name" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="destination">Dream Destination</label>
+          <select id="destination">
+            <option value="">Select a destination</option>
+            <option>Santorini, Greece</option>
+            <option>Amalfi Coast, Italy</option>
+            <option>Bali, Indonesia</option>
+            <option>Maldives</option>
+            <option>Provence, France</option>
+            <option>Somewhere Surprise Me</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us More</label>
+          <textarea id="message" rows="4" placeholder="Describe your ideal escape…"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Begin My Journey</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">VQUINT</span>
+        <p>Luxury travel, reimagined for the discerning explorer.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Explore</h5>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#inquire">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h5>Company</h5>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-links">
+        <h5>Follow Us</h5>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VQuint Expeditions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
